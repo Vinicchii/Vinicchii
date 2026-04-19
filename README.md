@@ -16,7 +16,7 @@ Neste perfil você consegue acompanhar meu desenvolvimento de perto, desde os me
 
 <br>
 
-**@Vinicchii:** Atualmente o meu projeto favorito é este [The MET concept](github.com/Vinicchii/layout_landing-page). Na qual utilizei metodologia BEM, Sass e display grid para desing responsivo.
+**@Vinicchii:** Atualmente o meu projeto favorito é este [The MET concept](https://vinicchii.github.io/layout_landing-page/). Na qual utilizei metodologia BEM, Sass e display grid para desing responsivo.
 
 > [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Vinicchii&repo=layout_landing-page&theme=aura)](https://github.com/Vinicchii/layout_landing-page)
 
