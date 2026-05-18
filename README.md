@@ -5,8 +5,8 @@ Neste perfil você consegue acompanhar meu desenvolvimento de perto, desde os me
 <br>
 
 <div style="display: flex; justify-content: center; gap: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vinicchii&show_icons=true&theme=aura&include_all_commits=tru&line_height=23">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinicchii&theme=aura&layout=donut&hide_title=true">
+  <img src="https://github-readme-stats.shion.dev/api?username=Vinicchii&show_icons=true&theme=aura&include_all_commits=tru&line_height=23">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Vinicchii&theme=aura&layout=donut&hide_title=true">
 </div>
 <br>
 
@@ -18,7 +18,7 @@ Neste perfil você consegue acompanhar meu desenvolvimento de perto, desde os me
 
 **@Vinicchii:** Atualmente o meu projeto favorito é este [The MET concept](https://vinicchii.github.io/layout_landing-page/). Na qual utilizei metodologia BEM, Sass e display grid para desing responsivo.
 
-> [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Vinicchii&repo=layout_landing-page&theme=aura)](https://github.com/Vinicchii/layout_landing-page)
+> [![Readme Card](https://github-readme-stats.shion.dev/api/pin/?username=Vinicchii&repo=layout_landing-page&theme=aura)](https://github.com/Vinicchii/layout_landing-page)
 
 <br>
 
